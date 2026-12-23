@@ -15,7 +15,7 @@ Quick reference for agentic coding agents working in this repository.
 This is a GitHub Pages user site (`novafluxx.github.io`), served from the domain root — `base` is `/` for every target. `DEPLOY_TARGET=pages` only selects `site` (canonical origin for canonical/OG URLs); root deploys elsewhere read `SITE_URL`. Still use `import.meta.env.BASE_URL` for internal links/paths rather than hardcoding `/`, so a future subpath deploy doesn't break every asset.
 
 ## Astro version
-This repo currently uses Astro 7 (`astro@^7.3.5`) with Tailwind CSS v4 via `@tailwindcss/vite`.
+This repo currently uses Astro 7 (`astro@^7.5.3`) with Tailwind CSS v4 via `@tailwindcss/vite`.
 
 There are no Astro content collections or markdown-driven routes in the current tree. If content collections are reintroduced later, verify the current Astro APIs before copying older Astro 4/6 patterns.
 
