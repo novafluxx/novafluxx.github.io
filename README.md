@@ -35,7 +35,7 @@ src/
 | `pnpm dev` | Dev server at `localhost:4321` (base `/`) |
 | `pnpm build` | Production build to `./dist/` (Pages base when `DEPLOY_TARGET=pages`) |
 | `pnpm preview` | Preview the production build |
-| `pnpm check` | Typecheck via `astro check` |
+| `pnpm check` | Typecheck via `astro sync && tsc --noEmit` |
 
 Use **pnpm** (not npm/Bun). Treat `pnpm build` and `pnpm check` as the verification steps.
 

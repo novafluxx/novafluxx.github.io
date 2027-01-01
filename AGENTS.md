@@ -8,7 +8,7 @@ Quick reference for agentic coding agents working in this repository.
 - `pnpm dev`: dev server at `localhost:4321` (served from base `/`).
 - `pnpm build`: production build to `./dist/` (served from base `/`).
 - `pnpm preview`: preview the production build locally before pushing.
-- `pnpm check`: typecheck via `astro check` (`@astrojs/check` is a devDependency).
+- `pnpm check`: typecheck via `astro sync && tsc --noEmit` (TypeScript 7; checks `.ts`/`.mjs` files, not `.astro` templates).
 - No lint, formatter, or test command is configured. Treat `pnpm build` plus `pnpm check` as the verification steps.
 
 ## Base path and deploy target

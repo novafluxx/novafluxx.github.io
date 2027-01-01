@@ -11,7 +11,7 @@ Personal portfolio website for Justin High (QA Analyst & Automation Engineer) bu
 **Tech Stack:**
 - Astro 7 (static site generator)
 - Tailwind CSS 4 (via Vite plugin)
-- TypeScript 6
+- TypeScript 7
 - GitHub Pages (deployment)
 - pnpm (package manager)
 
@@ -23,7 +23,7 @@ Personal portfolio website for Justin High (QA Analyst & Automation Engineer) bu
 | `pnpm dev` | Start dev server at localhost:4321 |
 | `pnpm build` | Build production site to ./dist/ |
 | `pnpm preview` | Preview build locally |
-| `pnpm check` | Run TypeScript type checking (`astro check`) |
+| `pnpm check` | Run TypeScript type checking (`astro sync && tsc --noEmit`) |
 
 **Note:** Use `pnpm`, not Bun or npm. The version is pinned by the `packageManager` field in `package.json`, which pnpm honors natively via `managePackageManagerVersions` (on by default since pnpm 10) — Corepack is not required and is no longer bundled with Node 25+. There is no lint, formatter, or test setup, so treat `pnpm build` and `pnpm check` as the verification steps.
 
